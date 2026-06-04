@@ -7,7 +7,7 @@
 #     unalias ls la ll 2>/dev/null
 #     alias ls='lrls -A'
 #     alias la='lrls'
-#     alias ll='lrls -lh'
+#     alias ll='lrls -lhA'
 #
 # Set the environment variable LR_GNU_COLORS=1 to override (some) of the output
 # colors to match the default GNU colors.
